@@ -1,0 +1,1 @@
+Shell linter reading piped clipboard snippets to audit SSH config blocks and vim mark aliases, printing deduplicated adjacent rows as tab-separated stdout.
